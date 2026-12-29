@@ -1,9 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 :root {
-  --font-display:
-    Spline Sans, Inter, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji,
-    Segoe UI Symbol, Noto Color Emoji;
-  --font-mono:
-    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
-  --font-rounded: 'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif;
-  --font-serif: Georgia, 'Times New Roman', serif;
+  --color-imdb-badge: #f5c518;
+  --color-on-imdb-badge: #18181b;
+  --color-primary: #9f1239;
+  --color-on-primary: #fffaf9;
+  --color-primary-container: #e11d48;
+  --color-on-primary-container: #fffaf9;
+  --color-secondary: #6b4200;
+  --color-on-secondary: #fffaf5;
+  --color-secondary-container: #ffdda8;
+  --color-on-secondary-container: #472a00;
+  --color-tertiary: #0b6b52;
+  --color-on-tertiary: #f3fffa;
+  --color-error: #9b1c1c;
+  --color-on-error: #fffafa;
+  --color-background: #f6f3f0;
+  --color-on-background: #1a1718;
+  --color-surface: #f6f3f0;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #efebe8;
+  --color-surface-container: #e7e2de;
+  --color-surface-container-high: #ded8d4;
+  --color-surface-container-highest: #d4cec9;
+  --color-on-surface: #1a1718;
+  --color-surface-variant: #e7e1e4;
+  --color-on-surface-variant: #3f3a3d;
+  --color-outline: #5c5558;
+  --color-outline-variant: #7d767a;
+
+  --color-foreground: var(--color-on-background);
+  --color-muted: var(--color-on-surface-variant);
+  --color-element: var(--color-surface-container);
+  --color-selected: var(--color-surface-container-highest);
+  --color-splash: #208aef;
+  --color-input: var(--color-surface-container-lowest);
+  --color-container-input: var(--color-surface-container-low);
+  --color-input-fill: var(--color-surface-container-lowest);
+  --color-container-border: var(--color-outline-variant);
+  --color-input-placeholder: var(--color-on-surface-variant);
+  --color-button-fill: var(--color-primary-container);
+  /* var() mantém o token no runtime. Sem isso o NativeWind descarta a cor e o contador fecha o app. */
+  --color-countdown-warning: var(--color-imdb-badge);
+  --color-countdown-warning-text: var(--color-secondary);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-imdb-badge: #f5c518;
+    --color-on-imdb-badge: #18181b;
+    --color-primary: #ffb3b6;
+    --color-on-primary: #68001a;
+    --color-primary-container: #e11d48;
+    --color-on-primary-container: #fffaf9;
+    --color-secondary: #ffb95f;
+    --color-on-secondary: #472a00;
+    --color-secondary-container: #ee9800;
+    --color-on-secondary-container: #5b3800;
+    --color-tertiary: #74d8bd;
+    --color-on-tertiary: #00382d;
+    --color-error: #ffb4ab;
+    --color-on-error: #690005;
+    --color-background: #131316;
+    --color-on-background: #e4e1e5;
+    --color-surface: #131316;
+    --color-surface-container-lowest: #0e0e11;
+    --color-surface-container-low: #1b1b1e;
+    --color-surface-container: #1f1f22;
+    --color-surface-container-high: #2a2a2d;
+    --color-surface-container-highest: #353437;
+    --color-on-surface: #e4e1e5;
+    --color-surface-variant: #352829;
+    --color-on-surface-variant: #c8c6c9;
+    --color-outline: #919094;
+    --color-outline-variant: #2e2e33;
+  }
 }

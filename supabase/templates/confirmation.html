@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <meta name="supported-color-schemes" content="light only" />
+  <title>Seu código do Cinex</title>
+</head>
+<body style="margin:0; padding:0; background-color:#F6F3F0; -webkit-text-size-adjust:100%;">
+  <!-- Texto de pré-visualização (aparece na caixa de entrada, escondido no corpo) -->
+  <div style="display:none; max-height:0; overflow:hidden; mso-hide:all;">
+    Seu código de confirmação do Cinex é {{ .Token }}. Ele expira em 5 minutos.
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F6F3F0;">
+    <tr>
+      <td align="center" style="padding:40px 16px;">
+
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:520px;">
+
+          <!-- Logo -->
+          <tr>
+            <td align="center" style="padding-bottom:24px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="vertical-align:middle;">
+                    <img src="https://rrquqhggptrkybhhuggw.supabase.co/storage/v1/object/public/email-assets/logo.png"
+                         width="40" height="40" alt=""
+                         style="display:block; border:0; outline:none; border-radius:8px;" />
+                  </td>
+                  <td style="vertical-align:middle; padding-left:12px; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:26px; font-weight:700; color:#1A1718; letter-spacing:-0.25px;">
+                    Cinex
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Card -->
+          <tr>
+            <td style="background-color:#FFFFFF; border:1px solid #E7E2DE; border-radius:16px; overflow:hidden;">
+
+              <!-- Faixa na cor primária -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="height:6px; line-height:6px; font-size:0; background-color:#E11D48; border-radius:16px 16px 0 0;">&nbsp;</td>
+                </tr>
+              </table>
+
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="padding:32px 32px 8px 32px; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:26px; line-height:32px; font-weight:700; color:#1A1718;">
+                    {{ if .Data.name }}Olá, {{ .Data.name }}!{{ else }}Olá!{{ end }}
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 32px 0 32px; font-family:'DM Sans', Arial, Helvetica, sans-serif; font-size:15px; line-height:22px; color:#3F3A3D;">
+                    Sua conta no <strong style="color:#1A1718;">Cinex</strong> está quase pronta.
+                    Digite o código abaixo no app para confirmar o e-mail
+                    <strong style="color:#1A1718;">{{ .Email }}</strong>.
+                  </td>
+                </tr>
+
+                <!-- Código -->
+                <tr>
+                  <td align="center" style="padding:28px 32px 12px 32px;">
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td align="center" style="background-color:#F6F3F0; border:1px solid #E7E2DE; border-radius:12px; padding:18px 28px;">
+                          <span style="font-family:'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Courier New', monospace; font-size:36px; line-height:40px; font-weight:700; letter-spacing:10px; color:#9F1239;">{{ .Token }}</span>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" style="padding:0 32px 32px 32px; font-family:'DM Sans', Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; color:#5C5558;">
+                    O código expira em <strong style="color:#1A1718;">5 minutos</strong> e só pode ser usado uma vez.<br />
+                    Não compartilhe este código com ninguém.
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Rodapé -->
+          <tr>
+            <td align="center" style="padding:24px 16px 0 16px; font-family:'DM Sans', Arial, Helvetica, sans-serif; font-size:12px; line-height:17px; color:#7D767A;">
+              Você recebeu este e-mail porque alguém criou uma conta no Cinex com este endereço.<br />
+              Se não foi você, é só ignorar esta mensagem.
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
